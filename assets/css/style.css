@@ -1,0 +1,10 @@
+/* Estilos customizados para o Sistema de Senhas IPTU V2 */
+
+.senha-iptu-v2-guiche, .h-screen {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Ocultar cursor no modo tela cheia se inativo (controlado via JS) */
+#senha-tv-container {
+    transition: cursor 0.3s;
+}
