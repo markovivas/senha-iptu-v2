@@ -1,6 +1,6 @@
 # Sistema de Senhas IPTU V2 - Plugin WordPress
 
-Este plugin transforma o seu site WordPress em um sistema de chamadas de senhas completo, com controle de guichês e um painel para TV.
+Este plugin transforma o seu site WordPress em um sistema de chamadas de senhas completo, com controle de guichês e um painel para Televisão.
 
 ## 🚀 Funcionalidades
 
